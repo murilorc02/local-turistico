@@ -1,14 +1,20 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
 :root {
     font-size: 16px;
-
+    font-family: "Open Sans";
+    
     --bg-default: #F5F4F0;
     --border-primary: #D9D9D9;
-
+    
     --text-primary: #1B1B1B;
     --text-secondary: #333333;
     --text-tertiary: #696969;
     --text-headline: #E1624F;
-
+    
     --accent-blue: #0C51A7;
     --accent-orange: #E95E10;
     --accent-pink: #E5245E;
@@ -16,16 +22,69 @@
 }
 
 body {
+    background-color: var(--bg-default);
+}
+
+main {
     max-width: 1120px;
+    margin: auto;
+}
+
+hgroup {
+    margin-bottom: 8px;
+}
+
+.main-title {
+    margin-bottom: 40px;
+}
+
+figcaption {
+    margin-top: 24px;
+}
+
+.description {
+    font-style: italic;
+    text-align: center;
+}
+
+.kicker {
+    color: var(--text-headline);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.travel-list {
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+    list-style: none;
+    counter-reset: destination;
+}
+
+.card-travel h3::before {
+    counter-increment: destination;
+    content: counter(destination)". ";
 }
 
 hr {
+    border-style: solid;
     border-color: var(--border-primary);
+    border-width: 1px;
     margin: 40px 0 40px 0;
 }
 
 img {
+    width: 100%;
     border-radius: 28px;
+}
+
+#footer-icon {
+    width: inherit;
+}
+
+footer {
+    margin: 48px;
+    text-align: center;
 }
 
 h1 {
@@ -35,7 +94,6 @@ h1 {
 h2 {
     font-size: 32px;
 }
-
 h3 {
     font-size: 28px;
 }
